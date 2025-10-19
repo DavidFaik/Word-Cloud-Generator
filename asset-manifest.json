@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Word-Cloud-Generator/static/css/main.56a6a87c.css",
+    "main.js": "/Word-Cloud-Generator/static/js/main.2d0422ea.js",
+    "index.html": "/Word-Cloud-Generator/index.html",
+    "main.56a6a87c.css.map": "/Word-Cloud-Generator/static/css/main.56a6a87c.css.map",
+    "main.2d0422ea.js.map": "/Word-Cloud-Generator/static/js/main.2d0422ea.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.56a6a87c.css",
+    "static/js/main.2d0422ea.js"
+  ]
+}
